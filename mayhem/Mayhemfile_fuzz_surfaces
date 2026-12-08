@@ -1,0 +1,9 @@
+project: savantenvs/matplotplusplus
+target: fuzz-surfaces
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-surfaces/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_surfaces
+    libfuzzer: true
+    timeout: 5

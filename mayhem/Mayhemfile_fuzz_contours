@@ -1,0 +1,9 @@
+project: savantenvs/matplotplusplus
+target: fuzz-contours
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-contours/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_contours
+    libfuzzer: true
+    timeout: 5

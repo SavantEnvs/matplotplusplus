@@ -1,0 +1,9 @@
+project: savantenvs/matplotplusplus
+target: fuzz-imread
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-imread/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_imread
+    libfuzzer: true
+    timeout: 5

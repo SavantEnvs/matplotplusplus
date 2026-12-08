@@ -1,0 +1,17 @@
+histcounts_edges: 1,2,3
+histcounts_nbins: 1,2,3,4 | 0.7,1.6,2.5,3.4,4.3
+histcounts_prob: 0.25,0.5,0.25
+tokenize: the,cat,the,dog,a,cat
+wordcount: the,cat,dog | 3,2,1
+linspace: 0,0.25,0.5,0.75,1
+to_array_red: 0,1,0,0
+to_array_hex: 0,0,1,0
+line_spec_color: 0,1,0,0
+line_spec_marker: 2
+line_spec_plot:  with linespoints linecolor rgb "red" dashtype '--' linewidth 0.5000000000 pointsize 1.0000000000 pointtype 6
+contourc_lines: 1 points 10
+draw_has_title: 1
+draw_plot_cmds: 1
+draw_data: 1
+imread_channels: 1
+imread_pixels: 0,64,128,255

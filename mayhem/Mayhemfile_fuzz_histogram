@@ -1,0 +1,9 @@
+project: savantenvs/matplotplusplus
+target: fuzz-histogram
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-histogram/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_histogram
+    libfuzzer: true
+    timeout: 5
